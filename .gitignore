@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+.env
+
+# Browser automation runtime profile & state (contains local logins/sessions)
+browser/browser_profile/
+browser/active_tab.txt
+
+# Obsidian workspace state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini

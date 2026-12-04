@@ -1,0 +1,339 @@
+{
+  "main": {
+    "id": "169f27a438a65642",
+    "type": "split",
+    "children": [
+      {
+        "id": "025c9cdb2ffff1d2",
+        "type": "tabs",
+        "dimension": 51.3126491646778,
+        "children": [
+          {
+            "id": "ca6ad54bd18151da",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03 - Folder overviews/Folder - apps.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Folder - apps"
+            }
+          },
+          {
+            "id": "78b4f231541b69e1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "apps/launch.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "launch"
+            }
+          },
+          {
+            "id": "a08aa5d7b4ff3fed",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "apps/is_running.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "is_running"
+            }
+          },
+          {
+            "id": "80ebc9fd61e92b1d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "apps/open_file.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "open_file"
+            }
+          },
+          {
+            "id": "d75e00075b02c819",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "apps/open_folder.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "open_folder"
+            }
+          },
+          {
+            "id": "737eca4d3f290f3b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "apps/open_url.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "open_url"
+            }
+          },
+          {
+            "id": "e030e0833067aec2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "apps/find_app.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "find_app"
+            }
+          },
+          {
+            "id": "c65fbff32db0e872",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "apps/scan_apps.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "scan_apps"
+            }
+          }
+        ],
+        "currentTab": 2
+      },
+      {
+        "id": "58d8df18743121a1",
+        "type": "tabs",
+        "dimension": 48.6873508353222,
+        "children": [
+          {
+            "id": "d8df8b510834ec79",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "77456c6f79134c08",
+    "type": "split",
+    "children": [
+      {
+        "id": "4db331ff3594a159",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5d22d2f0d40f4031",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "d17caf112d1fe733",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "ab5dced11236f522",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 243.5
+  },
+  "right": {
+    "id": "aae761c5307cd1a0",
+    "type": "split",
+    "children": [
+      {
+        "id": "e6d4ded92c263216",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a1218633a970f04e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "apps/find_app.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "6050a3e62d147001",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "apps/find_app.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "645c3f3da288dd94",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "1686eb4f8004bad3",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "0ce13d341e71302e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "apps/find_app.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "a08aa5d7b4ff3fed",
+  "lastOpenFiles": [
+    "apps/launch.md",
+    "apps/open_url.md",
+    "apps/open_folder.md",
+    "apps/open_file.md",
+    "03 - Folder overviews/Folder - apps.md",
+    "apps/find_app.md",
+    "apps/scan_apps.md",
+    "01 - Proposal/6 - Security, privacy and safety.md",
+    "02 - Overview/Tests overview.md",
+    "02 - Overview/Project structure.md",
+    "keyboard/type_text.md",
+    "keyboard/hotkey.md",
+    "attachments/proposal-diagram-2.png",
+    "attachments/proposal-diagram-1.png",
+    "02 - Overview/Bugs found and fixed.md",
+    "01 - Proposal/5 - Architecture and tech stack.md",
+    "01 - Proposal/4 - Making it work for all apps and websites.md",
+    "01 - Proposal/3 - Real-world problems and solutions.md",
+    "01 - Proposal/7 - Roadmap and success metrics.md",
+    "01 - Proposal/8 - Risks and the ask.md",
+    "01 - Proposal/1 - Executive summary.md",
+    "00 - MAIN INFO.md",
+    "01 - Proposal/2 - Core use case - Open YouTube.md",
+    "screen/wait_for_image.md",
+    "tests/test_files.md",
+    "03 - Folder overviews/Folder - screen.md",
+    "browser/close_tab.md",
+    "browser/click_element.md"
+  ]
+}
